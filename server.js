@@ -38,7 +38,7 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const response = await ai.models.generateContent({
-      model: "gemini-3.8-flash",
+      model: "gemini-3.5-flash-lite",
       contents: `You are Smart Future AI India.
 Answer simply and directly.
 Keep normal answers around 50-100 words.
