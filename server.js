@@ -46,11 +46,9 @@ Avoid unnecessary headings and repetition.
 Give detailed answers only when requested.
 
 User: ${message}`,
-      config: {
-        maxOutputTokens: 300,
-        thinkingConfig: {
-          thinkingBudget: 0
-        }
+config: {
+  maxOutputTokens: 300
+}
       }
     });
 
